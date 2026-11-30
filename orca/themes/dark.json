@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#11191c",
+    "--foreground": "#e4e9df",
+    "--primary": "#b9d4d3",
+    "--primary-foreground": "#11191c"
+  },
+  "tokenColors": [
+    {
+      "scope": "comment",
+      "settings": {
+        "foreground": "#8a9c96",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#8daeb7"
+      }
+    },
+    {
+      "scope": "string",
+      "settings": {
+        "foreground": "#a5b99b"
+      }
+    }
+  ]
+}

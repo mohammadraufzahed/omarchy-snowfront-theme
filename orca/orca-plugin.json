@@ -1,0 +1,20 @@
+{
+  "manifestVersion": 2,
+  "id": "snowfront",
+  "name": "Snowfront",
+  "version": "0.1.0",
+  "description": "Frosted charcoal and winter greens for Orca.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "snowfront-dark",
+        "title": "Snowfront",
+        "path": "themes/dark.json"
+      }
+    ]
+  }
+}

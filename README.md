@@ -37,6 +37,10 @@ hl.window_rule({ match = { tag = "chromium-based-browser" }, opacity = "0.94 0.9
 
 These rules fade the **whole browser window**, including web pages, and keep fullscreen opaque. Glassy mode affects the desktop globally; remove the rules and run `omarchy hyprland window transparency transparent` to undo. Normal Chrome/Chromium extensions cannot make only the toolbar transparent to the desktop. Omarchy's registry does not install the `firefox/` directory; clone the repository to access it.
 
+## Orca
+
+The [`orca/`](orca/) folder contains an Orca app-theme plugin using the Snowfront palette. From a full repository checkout, install it with `orca-ide plugin install ./orca`, then select **Snowfront** in Orca's appearance settings. The Omarchy registry does not install this folder. The Orca theme controls colors, not window transparency.
+
 ## Wallpaper credits
 
 The photographs below were downloaded from Unsplash and center-cropped to 16:9. They depict winter landscapes, not wartime scenes.
