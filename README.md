@@ -18,6 +18,12 @@ omarchy theme set snowfront
 
 Cycle wallpapers with `omarchy theme bg next`. Omarchy generates terminal, shell, and supported application themes from `colors.toml`.
 
+## Applications
+
+- **VS Code, VSCodium and Cursor:** Omarchy generates and selects its local `Omarchy` color theme from Snowfront's palette when theme sync is enabled. Reload the editor if necessary.
+- **Obsidian, Foot, btop, Neovim and other supported applications:** Omarchy generates their colors from the same palette; app-specific setup may be needed. GTK applications such as Files follow Omarchy's system theme.
+- **Telegram Desktop:** In Settings → Chat Settings → Chat Background → Choose from file, select [`telegram/snowfront.tdesktop-theme`](telegram/snowfront.tdesktop-theme) from a full repository checkout, then preview and keep the changes. Telegram handles its theme separately and it does not follow Omarchy theme changes automatically. Unspecified Telegram colors use its defaults. The Omarchy registry does not install the `telegram/` folder.
+
 ## Browsers
 
 Omarchy generates `chromium.theme` from the Snowfront background and applies its browser color policy to Chromium, Google Chrome, Edge, and Brave when the theme is set. Browser policy application may require administrator authorization; existing browser themes can also override its appearance.
