@@ -18,6 +18,14 @@ omarchy theme set snowfront
 
 Cycle wallpapers with `omarchy theme bg next`. Omarchy generates terminal, shell, and supported application themes from `colors.toml`.
 
+## Browsers
+
+Omarchy generates `chromium.theme` from the Snowfront background and applies its browser color policy to Chromium, Google Chrome, Edge, and Brave when the theme is set. Browser policy application may require administrator authorization; existing browser themes can also override its appearance.
+
+The Firefox color theme source is in [`firefox/`](firefox/). Firefox does not support installing unsigned themes permanently in standard releases. To preview it temporarily, open `about:debugging#/runtime/this-firefox`, choose **Load Temporary Add-on**, and select `firefox/manifest.json` from a repository checkout. A permanent, shareable installation requires publishing the theme on [Firefox Add-ons](https://addons.mozilla.org/developers/); Omarchy's theme installer does not install Firefox add-ons.
+
+For compositor-level frosted glass, run `omarchy hyprland window transparency glassy`. This is a **desktop-wide setting**, not a browser or Snowfront setting. Browsers may draw opaque surfaces, so their toolbars and web pages may not become transparent; Firefox theme colors alone do not create real blur. Switch back with `omarchy hyprland window transparency transparent` or `opaque`.
+
 ## Wallpaper credits
 
 The photographs below were downloaded from Unsplash and center-cropped to 16:9. They depict winter landscapes, not wartime scenes.

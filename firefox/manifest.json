@@ -1,0 +1,46 @@
+{
+  "manifest_version": 2,
+  "name": "Snowfront",
+  "version": "1.0.0",
+  "description": "A frosted charcoal and winter-green theme for Firefox.",
+  "browser_specific_settings": {
+    "gecko": { "id": "snowfront-theme@omarchy.local", "strict_min_version": "70.0" }
+  },
+  "theme": {
+    "colors": {
+      "frame": "#11191c",
+      "tab_background_text": "#c5d2ca",
+      "tab_selected": "#233135",
+      "tab_text": "#f1f5ec",
+      "tab_line": "#b9d4d3",
+      "toolbar": "#1a2528",
+      "toolbar_text": "#e4e9df",
+      "toolbar_field": "#11191c",
+      "toolbar_field_text": "#e4e9df",
+      "toolbar_field_border": "#3b4a4b",
+      "toolbar_field_focus": "#233135",
+      "toolbar_field_text_focus": "#f1f5ec",
+      "toolbar_field_border_focus": "#b9d4d3",
+      "toolbar_top_separator": "#354d4c",
+      "toolbar_bottom_separator": "#354d4c",
+      "toolbar_vertical_separator": "#354d4c",
+      "toolbarbutton_icon": "#c5d2ca",
+      "toolbarbutton_hover": "#354d4c",
+      "toolbarbutton_active": "#465f5d",
+      "popup": "#1a2528",
+      "popup_text": "#e4e9df",
+      "popup_border": "#3b4a4b",
+      "popup_highlight": "#354d4c",
+      "popup_highlight_text": "#f1f5ec",
+      "sidebar": "#1a2528",
+      "sidebar_text": "#e4e9df",
+      "sidebar_border": "#3b4a4b",
+      "ntp_background": "#11191c",
+      "ntp_text": "#e4e9df",
+      "icons": "#c5d2ca",
+      "icons_attention": "#d2a36b",
+      "button_background_hover": "#354d4c",
+      "button_background_active": "#465f5d"
+    }
+  }
+}
