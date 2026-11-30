@@ -22,9 +22,20 @@ Cycle wallpapers with `omarchy theme bg next`. Omarchy generates terminal, shell
 
 Omarchy generates `chromium.theme` from the Snowfront background and applies its browser color policy to Chromium, Google Chrome, Edge, and Brave when the theme is set. Browser policy application may require administrator authorization; existing browser themes can also override its appearance.
 
-The Firefox color theme source is in [`firefox/`](firefox/). Firefox does not support installing unsigned themes permanently in standard releases. To preview it temporarily, open `about:debugging#/runtime/this-firefox`, choose **Load Temporary Add-on**, and select `firefox/manifest.json` from a repository checkout. A permanent, shareable installation requires publishing the theme on [Firefox Add-ons](https://addons.mozilla.org/developers/); Omarchy's theme installer does not install Firefox add-ons.
+For Firefox, [`firefox/userChrome.css`](firefox/userChrome.css) provides a matching toolbar, tabs and menus without an add-on. Copy it to `chrome/userChrome.css` in your Firefox profile, enable `toolkit.legacyUserProfileCustomizations.stylesheets` in `about:config`, and restart Firefox. Back up and merge any existing `userChrome.css`; do not overwrite your customizations. Find the profile under **Help → More troubleshooting information → Profile Directory**. The stylesheet remains active when switching Omarchy themes; remove it to undo.
 
-For compositor-level frosted glass, run `omarchy hyprland window transparency glassy`. This is a **desktop-wide setting**, not a browser or Snowfront setting. Browsers may draw opaque surfaces, so their toolbars and web pages may not become transparent; Firefox theme colors alone do not create real blur. Switch back with `omarchy hyprland window transparency transparent` or `opaque`.
+From a full repository checkout, `bash scripts/setup-firefox.sh /path/to/profile` installs both files when neither already exists. It refuses to overwrite existing settings. Firefox must be restarted. Scripts and `firefox/` assets are not installed by the Omarchy registry.
+
+The optional Firefox theme source is in [`firefox/manifest.json`](firefox/manifest.json). To preview it temporarily, open `about:debugging#/runtime/this-firefox`, choose **Load Temporary Add-on**, and select the manifest from a repository checkout. Permanent installation requires signing through [Firefox Add-ons](https://addons.mozilla.org/developers/).
+
+For frosted browser windows, enable `omarchy hyprland window transparency glassy` and add the following to `~/.config/hypr/looknfeel.lua`, then reload Hyprland:
+
+```lua
+hl.window_rule({ match = { tag = "firefox-based-browser" }, opacity = "0.94 0.90 1.0" })
+hl.window_rule({ match = { tag = "chromium-based-browser" }, opacity = "0.94 0.90 1.0" })
+```
+
+These rules fade the **whole browser window**, including web pages, and keep fullscreen opaque. Glassy mode affects the desktop globally; remove the rules and run `omarchy hyprland window transparency transparent` to undo. Normal Chrome/Chromium extensions cannot make only the toolbar transparent to the desktop. Omarchy's registry does not install the `firefox/` directory; clone the repository to access it.
 
 ## Wallpaper credits
 

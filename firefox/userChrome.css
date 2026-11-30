@@ -1,0 +1,23 @@
+/* Snowfront Firefox chrome. Window translucency is provided by Hyprland. */
+:root {
+  --toolbar-bgcolor: #1a2528 !important;
+  --toolbar-color: #e4e9df !important;
+  --lwt-accent-color: #11191c !important;
+  --lwt-text-color: #c5d2ca !important;
+  --toolbar-field-background-color: #11191c !important;
+  --toolbar-field-color: #e4e9df !important;
+  --toolbar-field-border-color: #3b4a4b !important;
+  --toolbar-field-focus-background-color: #233135 !important;
+  --toolbar-field-focus-color: #f1f5ec !important;
+  --toolbar-field-focus-border-color: #b9d4d3 !important;
+  --arrowpanel-background: #1a2528 !important;
+  --arrowpanel-color: #e4e9df !important;
+  --arrowpanel-border-color: #3b4a4b !important;
+  --tab-selected-bgcolor: #233135 !important;
+  --tab-selected-textcolor: #f1f5ec !important;
+  --toolbarbutton-hover-background: #354d4c !important;
+  --toolbarbutton-active-background: #465f5d !important;
+}
+#navigator-toolbox { border-bottom: 1px solid #354d4c !important; }
+#urlbar-background, #searchbar { border-radius: 8px !important; }
+.tabbrowser-tab[selected] .tab-background { border-top: 2px solid #b9d4d3 !important; }
