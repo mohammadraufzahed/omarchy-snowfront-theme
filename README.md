@@ -1,6 +1,6 @@
 # Snowfront
 
-A dark Omarchy theme inspired by winter landscapes and WWII-era field outposts. Frosted charcoal, field greens and muted signal colors accompany original illustrations and winter landscape photographs.
+A dark Omarchy theme inspired by winter landscapes and WWII-era field outposts. Frosted charcoal, field greens and muted signal colors accompany winter landscape photographs.
 
 ## Install
 
@@ -18,7 +18,7 @@ Cycle wallpapers with `omarchy theme bg next`. Omarchy generates terminal, shell
 
 ## Wallpaper credits
 
-The illustrated wallpapers are original artwork, not historical photographs. The first illustration's SVG source is included. The photographs below were downloaded from Unsplash and center-cropped to 16:9. They depict winter landscapes, not wartime scenes.
+The photographs below were downloaded from Unsplash and center-cropped to 16:9. They depict winter landscapes, not wartime scenes.
 
 | Wallpaper | Photographer and source |
 | --- | --- |
