@@ -2,6 +2,8 @@
 
 A dark Omarchy theme inspired by winter landscapes and WWII-era field outposts. Frosted charcoal, field greens and muted signal colors accompany winter landscape photographs.
 
+![Snowfront running on an Omarchy desktop](preview.png)
+
 ## Install
 
 ```bash
@@ -33,4 +35,4 @@ The photographs below were downloaded from Unsplash and center-cropped to 16:9. 
 | `photo-OMg8XtaxZT8.webp` | [Alan Rostovtev](https://unsplash.com/photos/OMg8XtaxZT8) |
 | `photo-EVpS8wgZMgU.webp` | [noelle](https://unsplash.com/photos/EVpS8wgZMgU) |
 
-The theme configuration is available under the [MIT License](LICENSE). Photographs, including the photograph in `preview.png`, remain subject to the [Unsplash License](https://unsplash.com/license); they are not covered by the MIT License.
+The theme configuration is available under the [MIT License](LICENSE). The wallpaper photographs remain subject to the [Unsplash License](https://unsplash.com/license); they are not covered by the MIT License.
